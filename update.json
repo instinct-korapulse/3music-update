@@ -1,0 +1,23 @@
+[
+  {
+    "tag_name": "v14.1.0",
+    "name": "3music 14.1.0",
+    "body": "3music 14.1.0 (Metrolist 14.1.0)",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-09T20:50:42Z",
+    "html_url": "",
+    "target_commitish": "main",
+    "assets": [
+      {
+        "name": "3music-14.1.0.apk",
+        "state": "uploaded",
+        "size": 0,
+        "browser_download_url": ""
+      }
+    ],
+    "versionCode": 156,
+    "versionName": "14.1.0",
+    "apkUrl": ""
+  }
+]
